@@ -1,0 +1,2 @@
+# rebase-squash
+rebase squash
